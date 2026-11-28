@@ -1,0 +1,16 @@
+[
+ {
+  "id": 120201,
+  "name": "Miku",
+  "displayName": "初音未来 Rabbit Hole Bunny",
+  "weaponType": "",
+  "element": "Others",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/MikuRabbitHole",
+  "image": "Covers/MikuBunny.png",
+  "pmx": "Rabbit Hole Hatsune Miku Bunny v1.0.pmx",
+  "base": "https://carlutic.github.io/others3/"
+ }
+]

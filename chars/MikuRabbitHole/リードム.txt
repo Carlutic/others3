@@ -1,0 +1,44 @@
+このreadmeはDeepLによって翻訳されました。
+
+こちらはR18版です。
+
+初音ミ◯ （ラビットホール） v1.0
+
+モデル：ShiroSythr
+
+Backup Link: https://drive.google.com/drive/folders/1bA6Z9CW9Ds2dGhsYeilOioFCtKREBr0A?usp=sharing
+
+Iwara： https://ecchi.iwara.tv/users/shirosythr
+YouTube：https://www.youtube.com/channel/UCgnnB13sK5l8LMyvppbZoTg
+Twitter：https://twitter.com/ShiroSythr
+Patreon: https://www.patreon.com/ShiroSythr
+Gumroad： https://shirosythr.gumroad.com/
+SubscribeStar: https://subscribestar.adult/shirosythr
+
+このモデルはバグのために更新される可能性がある。
+
+ルール
+許可する
+画像、動画、改造など、どのような内容でもOK。
+このモデルのパーツを他のキャラクターに使用することも可能です。
+
+禁止事項
+モデルの転売、編集したバージョンの販売、このモデルのパーツを使用したモデルの販売、個人的な利益のためにファイルで提供されたものを販売すること。
+攻撃的なコンテンツを作るためにこのモデルを使用すること。
+
+クレジットの提供は感謝します！
+私のモデルを作品に使用した場合はお知らせください！
+Twitterに投稿する場合は、@ShiroSythrをタグ付けしてください。
+
+変更履歴
+
+v0.9: 初期リリース
+v0.91:
+	-> いくつかの継ぎ目を修正
+	-> いくつかのエクスポートエラーを修正
+v1.0:
+	-> 代替衣装を追加
+	-> より多くのエクスポートエラーを修正
+
+今後の予定
+-> エラーの修正
