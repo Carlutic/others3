@@ -3,5 +3,27 @@
  "Body.png": "textures/Normal Maps/Body_Normal.png",
  "Bunny_Outfit.png": "textures/Normal Maps/Bunny_Outfit_Normal.png",
  "Casual_Outfit.png": "textures/Normal Maps/Casual_Outfit_Normal.png",
- "Toys.png": "textures/Normal Maps/Toys_Normal.png"
+ "Toys.png": "textures/Normal Maps/Toys_Normal.png",
+ "defaultMorphs": {
+  "BunnyEars_On": 1,
+  "Hair_Accessories_On": 1,
+  "Collar_On": 1,
+  "Necktie_On": 1,
+  "Bracelet_On": 1,
+  "Ribbons_On": 1,
+  "Hairband1_On": 1,
+  "CardsOn": 1,
+  "Hairband2_On": 1,
+  "BunnySuit_On_M": 1,
+  "Armband_On_M": 1,
+  "ThighStrap1_On_M": 1,
+  "ThighStrap2_On_M": 1,
+  "Fishnets_On_M": 1,
+  "Heels_On_M": 1,
+  "HoodieOnM": 1,
+  "Panties_OnM": 1,
+  "PantiesOnM": 1,
+  "Hair_Back_Casual_On_M": 1,
+  "GarterBelt_On_M": 1
+ }
 }
